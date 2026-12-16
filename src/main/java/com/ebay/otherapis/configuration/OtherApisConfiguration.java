@@ -29,7 +29,8 @@ public final class OtherApisConfiguration {
         "api.ebay.com",
         "api.sandbox.ebay.com",
         "apiz.ebay.com",
-        "apiz.sandbox.ebay.com"
+        "apiz.sandbox.ebay.com",
+        "graphqlapi.sandbox.ebay.com"
     )));
 
     /** Hosts that may use plain http, for example a local mock server. They must still be allowed hosts. */
@@ -42,6 +43,7 @@ public final class OtherApisConfiguration {
     private final String internationalShippingBaseUrl;
     private final String translationBaseUrl;
     private final String veroApiV2BaseUrl;
+    private final String graphQLBaseUrl;
 
     public OtherApisConfiguration() {
         this.allowedHosts = Collections.emptySet();
@@ -49,14 +51,16 @@ public final class OtherApisConfiguration {
         this.internationalShippingBaseUrl = "https://api.ebay.com/sell/edelivery_international_shipping/v1";
         this.translationBaseUrl = "https://api.ebay.com/commerce/translation/v1_beta";
         this.veroApiV2BaseUrl = "https://api.ebay.com/commerce/vero/v2";
+        this.graphQLBaseUrl = "https://api.ebay.com/graphql";
     }
 
     public OtherApisConfiguration(
             String identityBaseUrl,
             String internationalShippingBaseUrl,
             String translationBaseUrl,
-            String veroApiV2BaseUrl) {
-        this(identityBaseUrl, internationalShippingBaseUrl, translationBaseUrl, veroApiV2BaseUrl, Collections.emptySet());
+            String veroApiV2BaseUrl,
+            String graphQLBaseUrl) {
+        this(identityBaseUrl, internationalShippingBaseUrl, translationBaseUrl, veroApiV2BaseUrl, graphQLBaseUrl, Collections.emptySet());
     }
 
     /**
@@ -71,12 +75,14 @@ public final class OtherApisConfiguration {
             String internationalShippingBaseUrl,
             String translationBaseUrl,
             String veroApiV2BaseUrl,
+            String graphQLBaseUrl,
             Collection<String> allowedHosts) {
         this.allowedHosts = lowerCased(allowedHosts);
         this.identityBaseUrl = validateHost(identityBaseUrl);
         this.internationalShippingBaseUrl = validateHost(internationalShippingBaseUrl);
         this.translationBaseUrl = validateHost(translationBaseUrl);
         this.veroApiV2BaseUrl = validateHost(veroApiV2BaseUrl);
+        this.graphQLBaseUrl = validateHost(graphQLBaseUrl);
     }
 
     private String validateHost(String url) {
@@ -172,5 +178,9 @@ public final class OtherApisConfiguration {
 
     public String getVeroApiV2BaseUrl() {
         return veroApiV2BaseUrl;
+    }
+
+    public String getGraphQLBaseUrl() {
+        return graphQLBaseUrl;
     }
 }

@@ -1,5 +1,12 @@
 # ChangeLog
 
+## 0.4.0 (12/16/2026)
+
+- The following operations were added to `OtherApisGraphQLClient`:
+  - `userAsync`
+- The following members were added to `OtherApisClient`:
+  - `graphQL`
+
 ## 0.3.0 (11/26/2026)
 
 ### Breaking changes

@@ -3,15 +3,21 @@ import net.ltgt.gradle.errorprone.errorprone
 plugins {
     `java-library`
     `maven-publish`
+    embeddedKotlin("jvm")
+    id("com.apollographql.apollo") version "4.3.1"
     id("org.owasp.dependencycheck") version "12.1.3"
     id("net.ltgt.errorprone") version "4.3.0"
 }
 
 group = "com.ebay"
-version = "0.3.0"
+version = "0.4.0"
 
 java {
     toolchain { languageVersion.set(JavaLanguageVersion.of(17)) }
+}
+
+kotlin {
+    jvmToolchain(17)
 }
 
 dependencies {
@@ -26,6 +32,13 @@ dependencies {
     implementation("com.fasterxml.jackson.core:jackson-databind:2.22.4")
     implementation("org.slf4j:slf4j-api:2.0.17")
 
+    // GraphQL: Apollo Kotlin runtime
+    implementation("com.apollographql.apollo:apollo-runtime:4.3.1")
+
+    // Kotlin coroutines for CompletableFuture GraphQL results
+    api(platform("org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.11.0"))
+    api("org.jetbrains.kotlinx:kotlinx-coroutines-jdk8")
+
     errorprone("com.google.errorprone:error_prone_core:2.42.0")
     errorprone("com.uber.nullaway:nullaway:0.12.10")
 
@@ -35,6 +48,25 @@ dependencies {
         }
     }
 
+}
+
+apollo {
+    service("otherApis") {
+        packageName.set("com.ebay.otherapis.generated.graphql")
+        srcDir("src/main/graphql")
+        mapScalarToKotlinString("CountryCode")
+        mapScalarToKotlinString("DateTime")
+        mapScalarToKotlinString("Decimal")
+        mapScalarToKotlinString("Duration")
+        mapScalarToKotlinString("Epid")
+        mapScalarToKotlinString("HttpOrHttpsUrl")
+        mapScalarToKotlinString("HttpsUrl")
+        mapScalarToKotlinString("IdempotencyKey")
+        mapScalarToKotlinString("Invoicee")
+        mapScalarToKotlinLong("Long")
+        mapScalarToKotlinInt("Percentage")
+        mapScalarToKotlinString("Time")
+    }
 }
 
 
@@ -63,7 +95,7 @@ publishing {
             from(components["java"])
             groupId = "com.ebay"
             artifactId = "other-apis-java-sdk"
-            version = "0.3.0"
+            version = "0.4.0"
         }
     }
 }

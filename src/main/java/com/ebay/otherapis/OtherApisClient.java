@@ -14,6 +14,10 @@
 
 package com.ebay.otherapis;
 
+import com.ebay.otherapis.clients.graphql.ApolloClientFactory;
+import com.ebay.otherapis.clients.graphql.BearerTokenInterceptor;
+import com.ebay.otherapis.clients.graphql.DynamicGraphQLClient;
+import com.ebay.otherapis.clients.graphql.OtherApisGraphQLClient;
 import com.ebay.otherapis.clients.rest.IdentityClient;
 import com.ebay.otherapis.clients.rest.InternationalShippingClient;
 import com.ebay.otherapis.clients.rest.TranslationClient;
@@ -35,11 +39,13 @@ import java.util.concurrent.TimeUnit;
  */
 public final class OtherApisClient implements Closeable {
     private final OkHttpClient sharedHttpClient;
+    private final OkHttpClient apolloHttpClient;
 
     public final IdentityClient identity;
     public final InternationalShippingClient internationalShipping;
     public final TranslationClient translation;
     public final VeroApiV2Client veroApiV2;
+    public final OtherApisGraphQLClient graphQL;
 
     public OtherApisClient(OtherApisConfiguration config) {
         this.sharedHttpClient = new OkHttpClient.Builder()
@@ -65,11 +71,30 @@ public final class OtherApisClient implements Closeable {
         var veroApiV2Adapter = new OkHttpRequestAdapter(authProvider, null, null, sharedHttpClient);
         veroApiV2Adapter.setBaseUrl(config.getVeroApiV2BaseUrl());
         this.veroApiV2 = new VeroApiV2Client(new VeroApiV2ApiClient(veroApiV2Adapter), config);
+
+        this.apolloHttpClient = new OkHttpClient.Builder()
+            .connectTimeout(10, TimeUnit.SECONDS)
+            .readTimeout(30, TimeUnit.SECONDS)
+            .writeTimeout(30, TimeUnit.SECONDS)
+            .addInterceptor(new BearerTokenInterceptor(config))
+            .build();
+        var apolloClient = ApolloClientFactory.create(
+            config.getGraphQLBaseUrl(),
+            apolloHttpClient
+        );
+
+        this.graphQL = new OtherApisGraphQLClient(
+            apolloClient,
+            new DynamicGraphQLClient(sharedHttpClient, config),
+            config
+        );
     }
 
     @Override
     public void close() {
         sharedHttpClient.dispatcher().executorService().shutdown();
         sharedHttpClient.connectionPool().evictAll();
+        apolloHttpClient.dispatcher().executorService().shutdown();
+        apolloHttpClient.connectionPool().evictAll();
     }
 }
