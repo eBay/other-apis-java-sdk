@@ -54,6 +54,7 @@ apollo {
     service("otherApis") {
         packageName.set("com.ebay.otherapis.generated.graphql")
         srcDir("src/main/graphql")
+        mapScalarToKotlinString("BigIntAsString")
         mapScalarToKotlinString("CountryCode")
         mapScalarToKotlinString("DateTime")
         mapScalarToKotlinString("Decimal")
