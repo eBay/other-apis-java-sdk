@@ -22,7 +22,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
 /**
- * This type defines the response container of the &lt;b&gt;getbatteryQualifications&lt;/b&gt; method.
+ * This type defines the response container of the &lt;b&gt;getBatteryQualifications&lt;/b&gt; method.
  */
 @jakarta.annotation.Generated("com.microsoft.kiota")
 public class GetBatteryQualListResponses implements AdditionalDataHolder, Parsable {

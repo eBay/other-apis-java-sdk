@@ -39,7 +39,7 @@ public class ShipToAddressRequestData implements AdditionalDataHolder, Parsable 
      */
     private String company;
     /**
-     * The name of the contact person associated with the the ship-to address.
+     * The name of the contact person associated with the ship-to address.
      */
     private String contact;
     /**
@@ -119,7 +119,7 @@ public class ShipToAddressRequestData implements AdditionalDataHolder, Parsable 
         return this.company;
     }
     /**
-     * Gets the contact property value. The name of the contact person associated with the the ship-to address.
+     * Gets the contact property value. The name of the contact person associated with the ship-to address.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -261,7 +261,7 @@ public class ShipToAddressRequestData implements AdditionalDataHolder, Parsable 
         this.company = value;
     }
     /**
-     * Sets the contact property value. The name of the contact person associated with the the ship-to address.
+     * Sets the contact property value. The name of the contact person associated with the ship-to address.
      * @param value Value to set for the contact property.
      */
     public void setContact(@jakarta.annotation.Nullable final String value) {

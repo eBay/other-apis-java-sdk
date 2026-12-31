@@ -43,7 +43,7 @@ public class Address implements AdditionalDataHolder, Parsable {
      */
     private String city;
     /**
-     * The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard of the country of the address.
+     * The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard code of the country of the address.
      */
     private CountryCodeEnum country;
     /**
@@ -107,7 +107,7 @@ public class Address implements AdditionalDataHolder, Parsable {
         return this.city;
     }
     /**
-     * Gets the country property value. The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard of the country of the address.
+     * Gets the country property value. The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard code of the country of the address.
      * @return a {@link CountryCodeEnum}
      */
     @jakarta.annotation.Nullable
@@ -198,7 +198,7 @@ public class Address implements AdditionalDataHolder, Parsable {
         this.city = value;
     }
     /**
-     * Sets the country property value. The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard of the country of the address.
+     * Sets the country property value. The two-letter &lt;a href=&quot;https://www.iso.org/iso-3166-country-codes.html&quot;&gt;ISO 3166&lt;/a&gt; standard code of the country of the address.
      * @param value Value to set for the country property.
      */
     public void setCountry(@jakarta.annotation.Nullable final CountryCodeEnum value) {

@@ -39,7 +39,7 @@ public class CancelPackagesResponsesData implements AdditionalDataHolder, Parsab
      */
     private String packageId;
     /**
-     * The result code detailing the results cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.
+     * The result code detailing the results of the cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.
      */
     private String resultCode;
     /**
@@ -95,7 +95,7 @@ public class CancelPackagesResponsesData implements AdditionalDataHolder, Parsab
         return this.packageId;
     }
     /**
-     * Gets the resultCode property value. The result code detailing the results cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.
+     * Gets the resultCode property value. The result code detailing the results of the cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -135,7 +135,7 @@ public class CancelPackagesResponsesData implements AdditionalDataHolder, Parsab
         this.packageId = value;
     }
     /**
-     * Sets the resultCode property value. The result code detailing the results cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.
+     * Sets the resultCode property value. The result code detailing the results of the cancelation process.&lt;br&gt;&lt;br&gt;For example, a result code of &lt;code&gt;200&lt;/code&gt; indicates that the call was a success and the package and tracking number were canceled.
      * @param value Value to set for the resultCode property.
      */
     public void setResultCode(@jakarta.annotation.Nullable final String value) {

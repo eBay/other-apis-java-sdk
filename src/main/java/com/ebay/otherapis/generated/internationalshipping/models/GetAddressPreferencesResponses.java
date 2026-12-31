@@ -95,7 +95,7 @@ public class GetAddressPreferencesResponses implements AdditionalDataHolder, Par
      */
     private String street2;
     /**
-     * The third line of the street address of address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;
+     * The third line of the street address of the address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;
      */
     private String street3;
     /**
@@ -282,7 +282,7 @@ public class GetAddressPreferencesResponses implements AdditionalDataHolder, Par
         return this.street2;
     }
     /**
-     * Gets the street3 property value. The third line of the street address of address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;
+     * Gets the street3 property value. The third line of the street address of the address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -443,7 +443,7 @@ public class GetAddressPreferencesResponses implements AdditionalDataHolder, Par
         this.street2 = value;
     }
     /**
-     * Sets the street3 property value. The third line of the street address of address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;
+     * Sets the street3 property value. The third line of the street address of the address.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This field is always returned, but will show as null or have an empty value if not defined/applicable.&lt;/span&gt;
      * @param value Value to set for the street3 property.
      */
     public void setStreet3(@jakarta.annotation.Nullable final String value) {

@@ -39,7 +39,7 @@ public class TranslateResponse implements AdditionalDataHolder, Parsable {
      */
     private LanguageEnum to;
     /**
-     * An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings are expected in the future.
+     * An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings is expected in the future.
      */
     private java.util.List<Translation> translations;
     /**
@@ -95,7 +95,7 @@ public class TranslateResponse implements AdditionalDataHolder, Parsable {
         return this.to;
     }
     /**
-     * Gets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings are expected in the future.
+     * Gets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings is expected in the future.
      * @return a {@link java.util.List<Translation>}
      */
     @jakarta.annotation.Nullable
@@ -135,7 +135,7 @@ public class TranslateResponse implements AdditionalDataHolder, Parsable {
         this.to = value;
     }
     /**
-     * Sets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings are expected in the future.
+     * Sets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings is expected in the future.
      * @param value Value to set for the translations property.
      */
     public void setTranslations(@jakarta.annotation.Nullable final java.util.List<Translation> value) {

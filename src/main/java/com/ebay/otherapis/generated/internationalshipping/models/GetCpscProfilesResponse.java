@@ -51,7 +51,7 @@ public class GetCpscProfilesResponse implements AdditionalDataHolder, Parsable {
      */
     private String prev;
     /**
-     * This array returns information about each CPSC profiles associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.
+     * This array returns information about each CPSC profile associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.
      */
     private java.util.List<CpscProfile> profiles;
     /**
@@ -139,7 +139,7 @@ public class GetCpscProfilesResponse implements AdditionalDataHolder, Parsable {
         return this.prev;
     }
     /**
-     * Gets the profiles property value. This array returns information about each CPSC profiles associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.
+     * Gets the profiles property value. This array returns information about each CPSC profile associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.
      * @return a {@link java.util.List<CpscProfile>}
      */
     @jakarta.annotation.Nullable
@@ -212,7 +212,7 @@ public class GetCpscProfilesResponse implements AdditionalDataHolder, Parsable {
         this.prev = value;
     }
     /**
-     * Sets the profiles property value. This array returns information about each CPSC profiles associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.
+     * Sets the profiles property value. This array returns information about each CPSC profile associated with the seller&apos;s eDIS account, including the name, identifier, and type of the profile.
      * @param value Value to set for the profiles property.
      */
     public void setProfiles(@jakarta.annotation.Nullable final java.util.List<CpscProfile> value) {

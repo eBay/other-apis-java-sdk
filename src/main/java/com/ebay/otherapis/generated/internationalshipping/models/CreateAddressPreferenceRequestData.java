@@ -79,7 +79,7 @@ public class CreateAddressPreferenceRequestData implements AdditionalDataHolder,
      */
     private String street3;
     /**
-     * The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+     * The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
      */
     private AddressTypeEnum type;
     /**
@@ -225,7 +225,7 @@ public class CreateAddressPreferenceRequestData implements AdditionalDataHolder,
         return this.street3;
     }
     /**
-     * Gets the type property value. The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+     * Gets the type property value. The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
      * @return a {@link AddressTypeEnum}
      */
     @jakarta.annotation.Nullable
@@ -345,7 +345,7 @@ public class CreateAddressPreferenceRequestData implements AdditionalDataHolder,
         this.street3 = value;
     }
     /**
-     * Sets the type property value. The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+     * Sets the type property value. The address type of the address being created.&lt;br&gt;&lt;br&gt;&lt;b&gt;Valid values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;SHIP_FROM_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;RETURN_ADDRESS&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
      * @param value Value to set for the type property.
      */
     public void setType(@jakarta.annotation.Nullable final AddressTypeEnum value) {

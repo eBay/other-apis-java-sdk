@@ -31,7 +31,7 @@ public class BundleLabelResponseData implements AdditionalDataHolder, Parsable {
      */
     private Map<String, Object> additionalData;
     /**
-     * The base 64 string value for the bundle label.&lt;br&gt;&lt;br&gt;This string value can be converted into a PDF file.
+     * The base64 string value for the bundle label.&lt;br&gt;&lt;br&gt;This string value can be converted into a PDF file.
      */
     private String base64Str;
     /**
@@ -59,7 +59,7 @@ public class BundleLabelResponseData implements AdditionalDataHolder, Parsable {
         return this.additionalData;
     }
     /**
-     * Gets the base64Str property value. The base 64 string value for the bundle label.&lt;br&gt;&lt;br&gt;This string value can be converted into a PDF file.
+     * Gets the base64Str property value. The base64 string value for the bundle label.&lt;br&gt;&lt;br&gt;This string value can be converted into a PDF file.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -93,7 +93,7 @@ public class BundleLabelResponseData implements AdditionalDataHolder, Parsable {
         this.additionalData = value;
     }
     /**
-     * Sets the base64Str property value. The base 64 string value for the bundle label.&lt;br&gt;&lt;br&gt;This string value can be converted into a PDF file.
+     * Sets the base64Str property value. The base64 string value for the bundle label.&lt;br&gt;&lt;br&gt;This string value can be converted into a PDF file.
      * @param value Value to set for the base64Str property.
      */
     public void setBase64Str(@jakarta.annotation.Nullable final String value) {
