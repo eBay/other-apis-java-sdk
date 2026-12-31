@@ -47,11 +47,11 @@ public class ServiceInfoResponses implements AdditionalDataHolder, Parsable {
      */
     private String descriptionZh;
     /**
-     * This array lists includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipping using the shipping service.
+     * This array includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipped using the shipping service.
      */
     private java.util.List<DirectionsResponses> directions;
     /**
-     * The incoterm information associated with the the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+     * The incoterm information associated with the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
      */
     private IncotermEnum incoterm;
     /**
@@ -83,7 +83,7 @@ public class ServiceInfoResponses implements AdditionalDataHolder, Parsable {
      */
     private String nameZh;
     /**
-     * The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the the &lt;b&gt;createPackage&lt;/b&gt; method.
+     * The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the &lt;b&gt;createPackage&lt;/b&gt; method.
      */
     private String shippingServiceId;
     /**
@@ -143,7 +143,7 @@ public class ServiceInfoResponses implements AdditionalDataHolder, Parsable {
         return this.descriptionZh;
     }
     /**
-     * Gets the directions property value. This array lists includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipping using the shipping service.
+     * Gets the directions property value. This array includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipped using the shipping service.
      * @return a {@link java.util.List<DirectionsResponses>}
      */
     @jakarta.annotation.Nullable
@@ -174,7 +174,7 @@ public class ServiceInfoResponses implements AdditionalDataHolder, Parsable {
         return deserializerMap;
     }
     /**
-     * Gets the incoterm property value. The incoterm information associated with the the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+     * Gets the incoterm property value. The incoterm information associated with the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
      * @return a {@link IncotermEnum}
      */
     @jakarta.annotation.Nullable
@@ -238,7 +238,7 @@ public class ServiceInfoResponses implements AdditionalDataHolder, Parsable {
         return this.nameZh;
     }
     /**
-     * Gets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the the &lt;b&gt;createPackage&lt;/b&gt; method.
+     * Gets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the &lt;b&gt;createPackage&lt;/b&gt; method.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -303,14 +303,14 @@ public class ServiceInfoResponses implements AdditionalDataHolder, Parsable {
         this.descriptionZh = value;
     }
     /**
-     * Sets the directions property value. This array lists includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipping using the shipping service.
+     * Sets the directions property value. This array includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipped using the shipping service.
      * @param value Value to set for the directions property.
      */
     public void setDirections(@jakarta.annotation.Nullable final java.util.List<DirectionsResponses> value) {
         this.directions = value;
     }
     /**
-     * Sets the incoterm property value. The incoterm information associated with the the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+     * Sets the incoterm property value. The incoterm information associated with the shipping service.&lt;br&gt;&lt;br&gt;&lt;b&gt;Supported values&lt;/b&gt;:&lt;ul&gt;&lt;li&gt;&lt;code&gt;DDP&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DDU&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
      * @param value Value to set for the incoterm property.
      */
     public void setIncoterm(@jakarta.annotation.Nullable final IncotermEnum value) {
@@ -366,7 +366,7 @@ public class ServiceInfoResponses implements AdditionalDataHolder, Parsable {
         this.nameZh = value;
     }
     /**
-     * Sets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the the &lt;b&gt;createPackage&lt;/b&gt; method.
+     * Sets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.&lt;br&gt;&lt;br&gt;This value can be input in the &lt;a href=&quot;/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid&quot;&gt;shippingServiceId&lt;/a&gt; field when creating a package through the &lt;b&gt;createPackage&lt;/b&gt; method.
      * @param value Value to set for the shippingServiceId property.
      */
     public void setShippingServiceId(@jakarta.annotation.Nullable final String value) {

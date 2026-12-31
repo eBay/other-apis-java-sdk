@@ -31,7 +31,7 @@ public class GetHandoverSheetResponsesData implements AdditionalDataHolder, Pars
      */
     private Map<String, Object> additionalData;
     /**
-     * The base 64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
+     * The base64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
      */
     private String base64Str;
     /**
@@ -59,7 +59,7 @@ public class GetHandoverSheetResponsesData implements AdditionalDataHolder, Pars
         return this.additionalData;
     }
     /**
-     * Gets the base64Str property value. The base 64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
+     * Gets the base64Str property value. The base64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -93,7 +93,7 @@ public class GetHandoverSheetResponsesData implements AdditionalDataHolder, Pars
         this.additionalData = value;
     }
     /**
-     * Sets the base64Str property value. The base 64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
+     * Sets the base64Str property value. The base64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
      * @param value Value to set for the base64Str property.
      */
     public void setBase64Str(@jakarta.annotation.Nullable final String value) {

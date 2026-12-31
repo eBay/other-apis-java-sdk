@@ -22,7 +22,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
 /**
- * This type defines the list of addresses associated with a eDIS account.
+ * This type defines the list of addresses associated with an eDIS account.
  */
 @jakarta.annotation.Generated("com.microsoft.kiota")
 public class GetAddressPreferenceListResponsesData implements AdditionalDataHolder, Parsable {

@@ -75,7 +75,7 @@ public class ItemResponses implements AdditionalDataHolder, Parsable {
      */
     private String orderLineItem;
     /**
-     * The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Universal Coordinated Time (UTC) clock.
+     * The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Coordinated Universal Time (UTC) clock.
      */
     private String paymentDate;
     /**
@@ -257,7 +257,7 @@ public class ItemResponses implements AdditionalDataHolder, Parsable {
         return this.orderLineItem;
     }
     /**
-     * Gets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Universal Coordinated Time (UTC) clock.
+     * Gets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Coordinated Universal Time (UTC) clock.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -450,7 +450,7 @@ public class ItemResponses implements AdditionalDataHolder, Parsable {
         this.orderLineItem = value;
     }
     /**
-     * Sets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Universal Coordinated Time (UTC) clock.
+     * Sets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Coordinated Universal Time (UTC) clock.
      * @param value Value to set for the paymentDate property.
      */
     public void setPaymentDate(@jakarta.annotation.Nullable final String value) {

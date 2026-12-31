@@ -35,7 +35,7 @@ public class AddComplaintRequestData implements AdditionalDataHolder, Parsable {
      */
     private java.util.List<String> affectedPackages;
     /**
-     * The date in which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; 
+     * The date on which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; 
      */
     private String complaintDate;
     /**
@@ -47,7 +47,7 @@ public class AddComplaintRequestData implements AdditionalDataHolder, Parsable {
      */
     private ComplaintTypeEnum complaintType;
     /**
-     * The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complain being filed is associated with a specific address.
+     * The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complaint being filed is associated with a specific address.
      */
     private Integer preferenceId;
     /**
@@ -87,7 +87,7 @@ public class AddComplaintRequestData implements AdditionalDataHolder, Parsable {
         return this.affectedPackages;
     }
     /**
-     * Gets the complaintDate property value. The date in which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; 
+     * Gets the complaintDate property value. The date on which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; 
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -126,7 +126,7 @@ public class AddComplaintRequestData implements AdditionalDataHolder, Parsable {
         return deserializerMap;
     }
     /**
-     * Gets the preferenceId property value. The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complain being filed is associated with a specific address.
+     * Gets the preferenceId property value. The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complaint being filed is associated with a specific address.
      * @return a {@link Integer}
      */
     @jakarta.annotation.Nullable
@@ -170,7 +170,7 @@ public class AddComplaintRequestData implements AdditionalDataHolder, Parsable {
         this.affectedPackages = value;
     }
     /**
-     * Sets the complaintDate property value. The date in which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; 
+     * Sets the complaintDate property value. The date on which the issue associated with the complaint occurred.&lt;br&gt;&lt;br&gt;&lt;b&gt;Format:&lt;/b&gt; &lt;code&gt;YYYY-MM-DDTHH:MM:SS.SSSZ&lt;/code&gt; 
      * @param value Value to set for the complaintDate property.
      */
     public void setComplaintDate(@jakarta.annotation.Nullable final String value) {
@@ -191,7 +191,7 @@ public class AddComplaintRequestData implements AdditionalDataHolder, Parsable {
         this.complaintType = value;
     }
     /**
-     * Sets the preferenceId property value. The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complain being filed is associated with a specific address.
+     * Sets the preferenceId property value. The unique identifier of the address associated with the complaint.&lt;br&gt;&lt;br&gt;This field is required if the complaint being filed is associated with a specific address.
      * @param value Value to set for the preferenceId property.
      */
     public void setPreferenceId(@jakarta.annotation.Nullable final Integer value) {

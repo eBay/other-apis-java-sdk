@@ -91,7 +91,7 @@ public class SkuRequest implements AdditionalDataHolder, Parsable {
      */
     private String skuNumber;
     /**
-     * The Harmonized System code for custom declaration. This value declares the category of the item..
+     * The Harmonized System code for customs declaration. This value declares the category of the item.
      */
     private String tariffCode;
     /**
@@ -274,7 +274,7 @@ public class SkuRequest implements AdditionalDataHolder, Parsable {
         return this.skuNumber;
     }
     /**
-     * Gets the tariffCode property value. The Harmonized System code for custom declaration. This value declares the category of the item..
+     * Gets the tariffCode property value. The Harmonized System code for customs declaration. This value declares the category of the item.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -436,7 +436,7 @@ public class SkuRequest implements AdditionalDataHolder, Parsable {
         this.skuNumber = value;
     }
     /**
-     * Sets the tariffCode property value. The Harmonized System code for custom declaration. This value declares the category of the item..
+     * Sets the tariffCode property value. The Harmonized System code for customs declaration. This value declares the category of the item.
      * @param value Value to set for the tariffCode property.
      */
     public void setTariffCode(@jakarta.annotation.Nullable final String value) {

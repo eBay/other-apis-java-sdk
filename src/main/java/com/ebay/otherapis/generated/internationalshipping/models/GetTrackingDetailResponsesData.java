@@ -55,7 +55,7 @@ public class GetTrackingDetailResponsesData implements AdditionalDataHolder, Par
      */
     private String eventPostalCode;
     /**
-     * This timestamp the time and date the tracking event occurred.
+     * This timestamp indicates the time and date the tracking event occurred.
      */
     private String eventTime;
     /**
@@ -143,7 +143,7 @@ public class GetTrackingDetailResponsesData implements AdditionalDataHolder, Par
         return this.eventPostalCode;
     }
     /**
-     * Gets the eventTime property value. This timestamp the time and date the tracking event occurred.
+     * Gets the eventTime property value. This timestamp indicates the time and date the tracking event occurred.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -261,7 +261,7 @@ public class GetTrackingDetailResponsesData implements AdditionalDataHolder, Par
         this.eventPostalCode = value;
     }
     /**
-     * Sets the eventTime property value. This timestamp the time and date the tracking event occurred.
+     * Sets the eventTime property value. This timestamp indicates the time and date the tracking event occurred.
      * @param value Value to set for the eventTime property.
      */
     public void setEventTime(@jakarta.annotation.Nullable final String value) {

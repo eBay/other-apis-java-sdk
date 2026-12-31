@@ -22,7 +22,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
 /**
- * This type defines the fields that describe a EU AR agents preferences.
+ * This type defines the fields that describe an EU AR agent&apos;s preferences.
  */
 @jakarta.annotation.Generated("com.microsoft.kiota")
 public class AgentPreferenceListResponse implements AdditionalDataHolder, Parsable {

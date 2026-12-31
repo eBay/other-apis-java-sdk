@@ -79,7 +79,7 @@ public class PackageInfoRequest implements AdditionalDataHolder, Parsable {
      */
     private String shippingServiceId;
     /**
-     * This container specifies the address details of the address ship-to address.
+     * This container specifies the address details of the ship-to address.
      */
     private ShipToAddressRequestData shipToAddress;
     /**
@@ -235,7 +235,7 @@ public class PackageInfoRequest implements AdditionalDataHolder, Parsable {
         return this.shippingServiceId;
     }
     /**
-     * Gets the shipToAddress property value. This container specifies the address details of the address ship-to address.
+     * Gets the shipToAddress property value. This container specifies the address details of the ship-to address.
      * @return a {@link ShipToAddressRequestData}
      */
     @jakarta.annotation.Nullable
@@ -373,7 +373,7 @@ public class PackageInfoRequest implements AdditionalDataHolder, Parsable {
         this.shippingServiceId = value;
     }
     /**
-     * Sets the shipToAddress property value. This container specifies the address details of the address ship-to address.
+     * Sets the shipToAddress property value. This container specifies the address details of the ship-to address.
      * @param value Value to set for the shipToAddress property.
      */
     public void setShipToAddress(@jakarta.annotation.Nullable final ShipToAddressRequestData value) {

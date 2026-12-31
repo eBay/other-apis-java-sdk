@@ -63,7 +63,7 @@ public class PickupAddressRequestData implements AdditionalDataHolder, Parsable 
      */
     private String postcode;
     /**
-     * The province code of the the pickup address.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;https://www.edisebay.com/open/development-guide-detail?id=36&quot; target=&quot;_blank&quot;&gt;eDIS Address Code Reference Data&lt;/a&gt; for valid province codes.
+     * The province code of the pickup address.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;https://www.edisebay.com/open/development-guide-detail?id=36&quot; target=&quot;_blank&quot;&gt;eDIS Address Code Reference Data&lt;/a&gt; for valid province codes.
      */
     private String province;
     /**
@@ -188,7 +188,7 @@ public class PickupAddressRequestData implements AdditionalDataHolder, Parsable 
         return this.postcode;
     }
     /**
-     * Gets the province property value. The province code of the the pickup address.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;https://www.edisebay.com/open/development-guide-detail?id=36&quot; target=&quot;_blank&quot;&gt;eDIS Address Code Reference Data&lt;/a&gt; for valid province codes.
+     * Gets the province property value. The province code of the pickup address.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;https://www.edisebay.com/open/development-guide-detail?id=36&quot; target=&quot;_blank&quot;&gt;eDIS Address Code Reference Data&lt;/a&gt; for valid province codes.
      * @return a {@link String}
      */
     @jakarta.annotation.Nullable
@@ -303,7 +303,7 @@ public class PickupAddressRequestData implements AdditionalDataHolder, Parsable 
         this.postcode = value;
     }
     /**
-     * Sets the province property value. The province code of the the pickup address.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;https://www.edisebay.com/open/development-guide-detail?id=36&quot; target=&quot;_blank&quot;&gt;eDIS Address Code Reference Data&lt;/a&gt; for valid province codes.
+     * Sets the province property value. The province code of the pickup address.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;https://www.edisebay.com/open/development-guide-detail?id=36&quot; target=&quot;_blank&quot;&gt;eDIS Address Code Reference Data&lt;/a&gt; for valid province codes.
      * @param value Value to set for the province property.
      */
     public void setProvince(@jakarta.annotation.Nullable final String value) {
